@@ -1,0 +1,9 @@
+pinecone-client==2.2.
+openai
+fastapi
+uvicorn
+sentence_transformers==2.2.2
+pandas==2.0.3
+python-dotenv
+tqdm
+python-multipart
